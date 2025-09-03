@@ -1,0 +1,131 @@
+{
+  "products": [
+    {
+      "name": "Matcha",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/catalog/matcha",
+      "category": "cooking",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:01:23.571610"
+    },
+    {
+      "name": "Matcha sweets",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/catalog/sweets",
+      "category": "cooking",
+      "stock_status": "in_stock",
+      "last_checked": "2025-07-30T22:01:49.066553"
+    },
+    {
+      "name": "Principal matcha",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/catalog/matcha/principal",
+      "category": "cooking",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:01:27.764833"
+    },
+    {
+      "name": "Matcha Favored by Tea Schools",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/catalog/matcha/tea-schools",
+      "category": "cooking",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:01:33.114486"
+    },
+    {
+      "name": "Matcha Favored by Temple",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/catalog/matcha/kancho",
+      "category": "cooking",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:01:37.204488"
+    },
+    {
+      "name": "Matcha for Cooking",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/catalog/matcha/syokuhin",
+      "category": "cooking",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:01:40.604800"
+    },
+    {
+      "name": "Sweetened Matcha",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/catalog/matcha/greentea",
+      "category": "cooking",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:01:44.659787"
+    },
+    {
+      "name": "Principal matchaKiwami Choan¥9,300$62.23€54.54£46.96¥447.61",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1g36020c1",
+      "category": "principal",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:00:37.889169"
+    },
+    {
+      "name": "Principal matchaUnkaku¥3,200〜$21.41〜€18.77〜£16.16〜¥154.02〜",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1141020c1",
+      "category": "principal",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:00:41.564721"
+    },
+    {
+      "name": "Principal matchaWako¥2,100〜$14.05〜€12.31〜£10.60〜¥101.07〜",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1161020c1",
+      "category": "principal",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:00:44.145790"
+    },
+    {
+      "name": "Principal matchaTenju¥12,800〜$85.65〜€75.06〜£64.64〜¥616.06〜",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1111020c1",
+      "category": "principal",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:00:47.644229"
+    },
+    {
+      "name": "Principal matchaChoan¥5,800〜$38.81〜€34.01〜£29.29〜¥279.15〜",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1121020c1",
+      "category": "principal",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:00:51.184095"
+    },
+    {
+      "name": "Principal matchaEiju¥4,200〜$28.10〜€24.63〜£21.21〜¥202.15〜",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1131020c1",
+      "category": "principal",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:00:54.158673"
+    },
+    {
+      "name": "Principal matchaKinrin¥2,500〜$16.73〜€14.66〜£12.62〜¥120.32〜",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1151020c1",
+      "category": "principal",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:00:58.552584"
+    },
+    {
+      "name": "Principal matchaYugen¥1,700〜$11.38〜€9.97〜£8.58〜¥81.82〜",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1171020c1",
+      "category": "principal",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:01:01.396432"
+    },
+    {
+      "name": "Principal matchaChigi no Shiro¥2,520〜$16.86〜€14.78〜£12.73〜¥121.29〜",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1181040c1",
+      "category": "principal",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:01:03.808578"
+    },
+    {
+      "name": "Principal matchaIsuzu¥2,120〜$14.19〜€12.43〜£10.71〜¥102.04〜",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1191040c1",
+      "category": "principal",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:01:06.293720"
+    },
+    {
+      "name": "Principal matchaAoarashi¥1,720〜$11.51〜€10.09〜£8.69〜¥82.78〜",
+      "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/11a1040c1",
+      "category": "principal",
+      "stock_status": "out_of_stock",
+      "last_checked": "2025-07-30T22:01:09.870593"
+    }
+  ],
+  "last_updated": "2025-07-30T22:01:49.066581"
+}
